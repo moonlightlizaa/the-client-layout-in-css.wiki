@@ -1,4 +1,5 @@
 # Bouwen
+## Mijn aanpak
 Voor het maken van de layouts heb ik alles op deze manier opgebouwd. Ik heb de `grid-area` van de header, nav, main en footer aangegeven met de eerste letters van de woorden, zodat het niet te lang en teveel werd om te typen. 
 
 Vervolgens had ik ook nog aangegeven met hoeveel columns en rows er zijn met  `grid-template-columns` en `grid-template-rows`. Ik heb een combinatie gebruikt van fr en px, omdat ik dat het makkelijkst vond om te gebruiken.
