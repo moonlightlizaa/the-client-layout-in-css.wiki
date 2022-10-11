@@ -1,0 +1,39 @@
+# Ontwerpen
+
+Ik heb eerst schetsen gemaakt van de basic layouts die ik zou gaan coderen. Ik heb elk deel een andere kleur gegeven zodat het voor mij duidelijk was. Ik heb aan de zijkant de `grid-template-columns` en `grid-template-rows` ingeschat. 
+
+## Basic Layout 1 
+
+![schets-layout-1](https://user-images.githubusercontent.com/106411511/195086858-1c7c156b-75b5-4d7e-bc4f-61bb3f01b97f.JPG)
+
+## Basic Layout 2
+
+![schets-layout-2](https://user-images.githubusercontent.com/106411511/195089579-fe69c55c-bcfb-4a1e-8de1-e15328c78b4c.JPG)
+
+## Basic Layout 3
+
+![schets-layout-3](https://user-images.githubusercontent.com/106411511/195090187-9c09b7f1-bc43-4c25-83b3-1fdfa3025203.JPG)
+
+## Basic Layout 4
+
+![schets-layout-4](https://user-images.githubusercontent.com/106411511/195090262-1f79d79d-7c6a-411b-bb28-13f9e34a2e35.JPG)
+
+## Basic Layout 5
+
+![schets-layout-5](https://user-images.githubusercontent.com/106411511/195090395-17a114ec-55c7-49fb-8083-9c5057812aa4.JPG)
+
+## Basic Layout 6
+
+![schets-layout-6](https://user-images.githubusercontent.com/106411511/195090438-7f7a9371-377b-4847-9759-e09fb788457d.JPG)
+
+## Basic Layout 7
+
+![schets-layout-7](https://user-images.githubusercontent.com/106411511/195090480-997b60af-e8d1-452f-bb70-3b74ca52f7ad.JPG)
+
+## Basic Layout 8
+
+![schets-layout-8](https://user-images.githubusercontent.com/106411511/195090520-0cdf6c5a-d9bb-449e-b5ea-fe837da6af82.JPG)
+
+## Basic Layout 9
+
+![schets-layout-9](https://user-images.githubusercontent.com/106411511/195090548-adb56837-babf-47d3-8acf-3c4c2e40178c.JPG)
