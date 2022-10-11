@@ -1,6 +1,8 @@
 # Ontwerpen
 
-Ik heb eerst schetsen gemaakt van de basic layouts die ik zou gaan coderen. Ik heb elk deel een andere kleur gegeven zodat het voor mij duidelijk was. Ik heb aan de zijkant de `grid-template-columns` en `grid-template-rows` ingeschat. 
+Ik heb eerst schetsen gemaakt van de basic layouts die ik zou gaan coderen. Ik heb elk deel een andere kleur gegeven zodat het voor mij duidelijk was. Ik heb aan de zijkant de `grid-template-columns` en `grid-template-rows` ingeschat. Ook heb ik de `grid-row-gap` en `grid-column-gap` aangegeven. 
+
+Het is bij elke schets op dezelfde manier gegaan.
 
 ## Schets Basic Layout 1 
 
