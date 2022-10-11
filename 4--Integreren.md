@@ -36,4 +36,15 @@ Ik heb de grid-area wel gekopieerd van grid layout 1, omdat ik het teveel moeite
 
 <img width="508" alt="Screenshot 2022-10-11 at 3 06 59 PM" src="https://user-images.githubusercontent.com/106411511/195099044-8cc98419-759f-4d77-bece-cf7177fa669e.png">
 
+## Grid layout 5
 
+Voor [Grid Layout 5](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-5.html) heb ik gewerkt ook weer met 4 columns en 6 rows gewerkt, waarvan een groot deel uit fr bestaat en ik soms een paar keer gebruik heb gemaakt van px om de column of row grootte aan te passen.
+
+<img width="499" alt="Screenshot 2022-10-11 at 3 15 32 PM" src="https://user-images.githubusercontent.com/106411511/195100968-e75e25bf-2be7-400f-aa3a-43359963dcb0.png">
+
+## Grid layout 6
+Voor [Grid Layout 6](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-6.html) heb ik gewerkt ook weer met 4 columns en 6 rows gewerkt, waarvan een groot deel uit fr bestaat en ik soms een paar keer gebruik heb gemaakt van px om de column of row grootte aan te passen. Ik heb hier gebruik gemaakt van twee columns van 250px.
+
+Ik heb de grid-area wel gekopieerd van grid layout 1, omdat ik het teveel moeite vond om het nog een keer te typen.
+
+<img width="513" alt="Screenshot 2022-10-11 at 3 16 59 PM" src="https://user-images.githubusercontent.com/106411511/195101271-28939453-75c0-45ad-9e39-7cfe987dcee1.png">
