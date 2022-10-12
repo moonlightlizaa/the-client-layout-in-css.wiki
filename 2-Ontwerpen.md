@@ -39,3 +39,11 @@ Het is bij elke schets op dezelfde manier gegaan.
 ## Schets Basic Layout 9
 
 ![schets-layout-9](https://user-images.githubusercontent.com/106411511/195090548-adb56837-babf-47d3-8acf-3c4c2e40178c.JPG)
+
+# Advanced Layouts
+
+## Schets Advanced layout 1
+![IMG_0134](https://user-images.githubusercontent.com/106411511/195300489-88f7d91b-d95e-4084-a4e9-81da7c62d80a.jpg)
+
+## Schets Advanced layout 2
+![IMG_0133](https://user-images.githubusercontent.com/106411511/195300584-6bb60ea2-ed65-41a1-8329-d1ddd653f317.jpg)
