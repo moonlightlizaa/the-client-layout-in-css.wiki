@@ -87,9 +87,11 @@ Ik heb de `grid-area` wel gekopieerd van grid layout 1, omdat ik het teveel moei
 Voor de advanced layouts heb ik gekozen om layout 1 en 3 te maken.
 ## Advanced layout 1
 Voor [Advanced Grid Layout 1 ](https://moonlightlizaa.github.io/the-client-layout-in-css/advanced/advanced-layout-1.html) heb ik gewerkt met 4 columns en 4 rows. En door een` .` in mijn `grid-template-area` te plaatsen bleef er een "gat" ertussen.
+<br>
 <img width="508" alt="Screenshot 2022-10-12 at 11 08 58 AM" src="https://user-images.githubusercontent.com/106411511/195301144-4c5d41f0-267a-48cc-b6c3-64ad5b1ab9be.png">
 
 
 ## Advanced layout 3
 Voor [Advanced Grid Layout 3 ](https://moonlightlizaa.github.io/the-client-layout-in-css/advanced/advanced-layout-3.html) heb ik gewerkt met 4 columns en 8 rows. Ik heb ervoor gezorgd dat de header, nav en footer over de main heen gingen door gebruik te maken van een relative position en daarna heb ik left gebruikt om het meer naar links te brengen. Waarschijnlijk zouden er meer opties zijn hiervoor maar dit vond ik het makkelijkst om te doen. 
+<br>
 <img width="603" alt="Screenshot 2022-10-12 at 11 11 58 AM" src="https://user-images.githubusercontent.com/106411511/195301864-1cde0181-f199-42e3-9845-a02111a3cbd7.png">
