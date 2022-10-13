@@ -1,4 +1,4 @@
-# Bouwen
+# Integreren
 ## Mijn aanpak
 Voor het maken van de layouts heb ik alles op deze manier opgebouwd. Ik heb de `grid-area` van de header, nav, main en footer aangegeven met de eerste letters van de woorden, zodat het niet te lang en teveel werd om te typen. 
 
