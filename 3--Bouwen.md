@@ -1,25 +1,16 @@
-# Integreren 
+# Bouwen
 
 Een korte uitleg van hoe ik al mijn layouts heb opgebouwd.
 
-## Shortcut link
-[Grid Layout 1](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-1.html)
+## Mijn aanpak
+Voor het maken van de layouts heb ik alles op deze manier opgebouwd. Ik heb de `grid-area` van de header, nav, main en footer aangegeven met de eerste letters van de woorden, zodat het niet te lang en teveel werd om te typen. 
 
-[Grid Layout 2](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-2.html)
+Vervolgens had ik ook nog aangegeven met hoeveel columns en rows er zijn met  `grid-template-columns` en `grid-template-rows`. Ik heb een combinatie gebruikt van fr en px, omdat ik dat het makkelijkst vond om te gebruiken.
 
-[Grid Layout 3](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-3.html)
+Ik had in het begin wel een beetje moeite met de  `grid-template-columns` en `grid-template-rows` omdat ik ze steeds door de war haalde. Maar na een paar keer gewoon wat dingen uitproberen en kijken wat er gebeurd is het toch wel goed gekomen. Ook heb ik uiteindelijk nog CSS Grid geoefend door [Grid Garden](https://codepip.com/games/grid-garden/) te spelen. 
 
-[Grid Layout 4](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-4.html)
+Ik vond het wel heel makkelijk om de grid te maken met de  `grid-template-areas`
 
-[Grid Layout 5](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-5.html)
-
-[Grid Layout 6](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-6.html)
-
-[Grid Layout 7](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-7.html)
-
-[Grid Layout 8](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-8.html)
-
-[Grid Layout 9](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-9.html)
 
 # Basic Layouts
 ## Grid layout 1
