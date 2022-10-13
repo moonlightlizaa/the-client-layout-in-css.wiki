@@ -1,4 +1,7 @@
 # Integreren
+De link naar de volledige site is hier 
+<br>
+https://moonlightlizaa.github.io/the-client-layout-in-css/index.html
 ## Shortcut link
 [Grid Layout 1](https://moonlightlizaa.github.io/the-client-layout-in-css/basic/basic-layout-1.html)
 
